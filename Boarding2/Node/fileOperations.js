@@ -25,20 +25,20 @@ fs.readFile("time.txt", "utf-8", (err, data) => {
             return;
         }
         console.log("file writed");
-        fs.copyFile("time.txt", "sample.txt", (err) => {
-            if (err) {
-                console.log(err);
-                return;
-            }
-            console.log("copied");
-        });
-        fs.link("time.txt","link.txt",(err)=>{
-            if(err){
-                console.log(err)
-                return
-            }
-            console.log("linking done")
-        })
+        // fs.copyFile("time.txt", "sample.txt", (err) => {
+        //     if (err) {
+        //         console.log(err);
+        //         return;
+        //     }
+        //     console.log("copied");
+        // });
+        // fs.link("time.txt","link.txt",(err)=>{
+        //     if(err){
+        //         console.log(err)
+        //         return
+        //     }
+        //     console.log("linking done")
+        // })
     });
 });
 
